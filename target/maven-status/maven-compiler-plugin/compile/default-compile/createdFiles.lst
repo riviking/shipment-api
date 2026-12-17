@@ -1,0 +1,4 @@
+com\example\shipmentapi\ShipmentRepository.class
+com\example\shipmentapi\ShipmentController.class
+com\example\shipmentapi\Shipment.class
+com\example\shipmentapi\ShipmentApiApplication.class
